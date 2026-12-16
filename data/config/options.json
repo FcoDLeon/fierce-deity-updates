@@ -1,0 +1,15 @@
+{
+  "OPTIONS": {
+    "Game_Name": "Fierce Deity: Echoes of Two Worlds",
+    "Port": "4000",
+    "MOTD": "Bienvenido a Fierce Deity: Echoes of Two Worlds",
+    "Website": "https://discord.gg/czHgYj6H3A",
+    "Volume": "80",
+    "DisableAdmins": "0",
+    "Update": "",
+    "Instructions": "Necesitas actualizar tu cliente.",
+    "ExpMultiplier": "1",
+    "DiscordApplicationId": "1580592057687351336",
+    "UpdateManifestUrl": "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/manifest.json"
+  }
+}

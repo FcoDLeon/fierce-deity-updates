@@ -1,0 +1,1207 @@
+{
+    "game":  "Fierce Deity: Echoes of Two Worlds",
+    "version":  "0.8.0",
+    "generatedAtUtc":  "2026-12-16T17:31:16.2023455+00:00",
+    "files":  [
+                  {
+                      "path":  "data/config/options.json",
+                      "sha256":  "945AA80CABA1EC8EAA918A13999E2F19546FB583F4F23D27408A9072309BB4C3",
+                      "size":  529,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data/config/options.json"
+                  },
+                  {
+                      "path":  "data/maps/map2.json",
+                      "sha256":  "5764651A0D3479D7A9E6E6485B597063155CB37D3DD1591B3CCC426E6F191DFF",
+                      "size":  1657490,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data/maps/map2.json"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/BCrypt-Net-Next.dll",
+                      "sha256":  "012AC3AD2F8F6290F4F5B4BC9BE5786F603B3FC468875E1BB034411EFCA10E0F",
+                      "size":  23040,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/BCrypt-Net-Next.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/clretwrc.dll",
+                      "sha256":  "B6B2766B5D8FCEFDA131BCC59E7C740FF5CA7AC7B546661B7E655DC4B6D3B004",
+                      "size":  310608,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/clretwrc.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/clrgc.dll",
+                      "sha256":  "4162D8F8A0EFD5E52DEB3C5F48BDACB25B59F62FFE44B6EBAC4040E1B9A414AB",
+                      "size":  667944,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/clrgc.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/clrjit.dll",
+                      "sha256":  "6398F7187DE13A8E6B11B77AB86D71D22125EB39FBBDC9AC0BB4606D85DF56E8",
+                      "size":  1777960,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/clrjit.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/coreclr.dll",
+                      "sha256":  "7FC8457F13EC008995422500685B7997EFEE80878F59419B76EF50A0E67327D9",
+                      "size":  4995880,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/coreclr.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/createdump.exe",
+                      "sha256":  "3310877926020C5503854382F264DA7AC0163A7942099A964744E4C0100B1734",
+                      "size":  71552,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/createdump.exe"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/e_sqlite3.dll",
+                      "sha256":  "B7385D722C83FB52142A00477A726723745916D22A555711EE89834C1111FB2E",
+                      "size":  1978880,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/e_sqlite3.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/GodotSharp.dll",
+                      "sha256":  "2AFE2686AACFEFAC36DA6601B59AEB05E560F06E4970CD5036100ACD2CA4249D",
+                      "size":  5928960,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/GodotSharp.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/hostfxr.dll",
+                      "sha256":  "D579C8D05DD7456BE1551AB0CC3A86BD298B5CD5675936332CC4C8E56E59984D",
+                      "size":  366376,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/hostfxr.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/hostpolicy.dll",
+                      "sha256":  "55FE7413BDDACAB3B3583A407C2425DA69D67E4189D8C13DF608470FC0315103",
+                      "size":  406824,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/hostpolicy.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/Microsoft.CSharp.dll",
+                      "sha256":  "F8695984287E917AF1A939AE5A9F00164A2861AE0A16F58105C942C0AF4ECA83",
+                      "size":  1005352,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/Microsoft.CSharp.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/Microsoft.Data.Sqlite.dll",
+                      "sha256":  "9D7CCF2674DB323C7C5F43A4F5914849ACC8FFC49A434FD990574B7428217FD5",
+                      "size":  174904,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/Microsoft.Data.Sqlite.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/Microsoft.DiaSymReader.Native.amd64.dll",
+                      "sha256":  "70E4B89978CE57EF87B28F4921F3140C383B04AA96E7F3BDB3C4EBB898FD8A72",
+                      "size":  2377016,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/Microsoft.DiaSymReader.Native.amd64.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/Microsoft.VisualBasic.Core.dll",
+                      "sha256":  "4313F3B400C4FEDD81D8921E01E6DE442B0CC9E75285C7A2C0892FE149F79920",
+                      "size":  1247016,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/Microsoft.VisualBasic.Core.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/Microsoft.VisualBasic.dll",
+                      "sha256":  "8CB8D685C81CCA2BA20E54B8211160F625D85C53E5F6FAD8A43549A2C45C8E19",
+                      "size":  17232,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/Microsoft.VisualBasic.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/Microsoft.Win32.Primitives.dll",
+                      "sha256":  "7FB0FBB9FF0686DFEAF79C07619135A1CD16D763B234A43C7893C5316373E3F2",
+                      "size":  15184,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/Microsoft.Win32.Primitives.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/Microsoft.Win32.Registry.dll",
+                      "sha256":  "E1E86B7E104E10BA1625EBEE8B7DCAE2775BB14F170EE8317BEDDDA99D505125",
+                      "size":  120616,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/Microsoft.Win32.Registry.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/mscordaccore.dll",
+                      "sha256":  "6298650DD58F53623B9DEE84FFE939A4CF7C927AD6EC61D3F734F187B4D9D4D3",
+                      "size":  1349000,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/mscordaccore.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/mscordaccore_amd64_amd64_8.0.3226.50405.dll",
+                      "sha256":  "6298650DD58F53623B9DEE84FFE939A4CF7C927AD6EC61D3F734F187B4D9D4D3",
+                      "size":  1349000,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/mscordaccore_amd64_amd64_8.0.3226.50405.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/mscordbi.dll",
+                      "sha256":  "356924526F3D512F92D0D7E4E1F62CEDC463FC4FDF23547E0B8AEEC0D82FBA14",
+                      "size":  1233760,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/mscordbi.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/mscorlib.dll",
+                      "sha256":  "DEC19A9FAA5C4787986568875F6022A95CE5A377FECE41D0CD2444FBDA2FEC83",
+                      "size":  59176,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/mscorlib.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/mscorrc.dll",
+                      "sha256":  "6FD8B3E76EE4723F07C33B6DBC9969BED141FA27D2C76919460421A114F88B52",
+                      "size":  136488,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/mscorrc.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/msquic.dll",
+                      "sha256":  "7B32A336B638570BFF7B2F4782EBDC05B8C70FAC76FDB412F3E8A3C181C32A61",
+                      "size":  537400,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/msquic.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/netstandard.dll",
+                      "sha256":  "C5EDB40C726A5A60DB6018962821E84EC60B91186DF65660A1A0ECBB67EF6DC4",
+                      "size":  100688,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/netstandard.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/ProjectEra.deps.json",
+                      "sha256":  "20E72B6DA46BA56F561B27323E48D9BE19046B5C8F7B84915FC2D621BD112502",
+                      "size":  31956,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/ProjectEra.deps.json"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/ProjectEra.dll",
+                      "sha256":  "A478D9451228369F7B57DD29B0976CE2C5146D973116044F4584D05E0A8940D8",
+                      "size":  2251776,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/ProjectEra.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/ProjectEra.runtimeconfig.json",
+                      "sha256":  "511A80DE278F8FFE791DFB45582AEA9BED99BA88AFD8FF3CE2561EE84236E088",
+                      "size":  372,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/ProjectEra.runtimeconfig.json"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/SQLitePCLRaw.batteries_v2.dll",
+                      "sha256":  "BC69777001EB4DB81C580F62835396F67E74AAA381EEF446193A904499D5310B",
+                      "size":  5120,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/SQLitePCLRaw.batteries_v2.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/SQLitePCLRaw.core.dll",
+                      "sha256":  "50C999A1AB2AFEACC93BCE5AC2948D3BB630D99D23EFC3CFCBD8BC11D3426EB7",
+                      "size":  51200,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/SQLitePCLRaw.core.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/SQLitePCLRaw.provider.e_sqlite3.dll",
+                      "sha256":  "02AD639F45A26DE1919FFBB6696BDB399AD01AFC149970A163C3867162F310B3",
+                      "size":  36864,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/SQLitePCLRaw.provider.e_sqlite3.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.AppContext.dll",
+                      "sha256":  "B7B1D115A707CA5AC6E819F969EE4281FE813FF1DA2B219EDCEF915D94A7D302",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.AppContext.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Buffers.dll",
+                      "sha256":  "D1222B8642C75039E3408BEDDD7F2CA7753683AF1A894D11322A896CA94BF428",
+                      "size":  15184,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Buffers.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Collections.Concurrent.dll",
+                      "sha256":  "F9966B6F207B9B0FCA7A8035008F414ADC5EA2BA8BAF83D847891781AA46A69F",
+                      "size":  276264,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Collections.Concurrent.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Collections.dll",
+                      "sha256":  "A5116ECAD89983A6C9670FAEEAD52DEF6248BF9017ACFF9264D4972DFDB94062",
+                      "size":  259880,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Collections.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Collections.Immutable.dll",
+                      "sha256":  "DBD34BAEDE4AADBA87CFD0D4F0B140B054CA0DFC19E0D8967BE923AA22027941",
+                      "size":  837456,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Collections.Immutable.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Collections.NonGeneric.dll",
+                      "sha256":  "1F8E46621250BAA782AC5B4C735F272059B80445C7B7C4975AE78A3B1F55AE2F",
+                      "size":  104232,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Collections.NonGeneric.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Collections.Specialized.dll",
+                      "sha256":  "96C06ABADEDA1EF45BB9C9E9CACA0FE1E6461AD61BEAB564C866F708685C621C",
+                      "size":  104272,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Collections.Specialized.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ComponentModel.Annotations.dll",
+                      "sha256":  "AB41F89F6BEADD5BDD9311F6D544425F4451DCADC3929E2E5AD8217180B4AFE5",
+                      "size":  198440,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ComponentModel.Annotations.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ComponentModel.DataAnnotations.dll",
+                      "sha256":  "3BA174AA522A0E6C43E87B59709DF2919D29B77571AA62D4E121D9228F00B8A6",
+                      "size":  16720,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ComponentModel.DataAnnotations.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ComponentModel.dll",
+                      "sha256":  "40559BB72151A338CA9B5DA79E6E484AEA4DEEF7F1CC5922996542480F452AFF",
+                      "size":  30544,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ComponentModel.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ComponentModel.EventBasedAsync.dll",
+                      "sha256":  "A89DADB4077947A5F6041DAD22308D3E573CE0C04DC36717CE99B5100532B643",
+                      "size":  46888,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ComponentModel.EventBasedAsync.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ComponentModel.Primitives.dll",
+                      "sha256":  "C7368F5D4E32FF30600AB0EFCD1272830C8D82852B82E21E872CAA27ED20596B",
+                      "size":  79696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ComponentModel.Primitives.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ComponentModel.TypeConverter.dll",
+                      "sha256":  "3276D54E3B2B3EA00FECCC317A5FA276B6BED9C08214D53570919A7DCE2F46D4",
+                      "size":  747304,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ComponentModel.TypeConverter.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Configuration.dll",
+                      "sha256":  "7094342509BB169A9FD2E96D110EEBA4935069DA317061ACD0C36E3ADD23E0E7",
+                      "size":  19240,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Configuration.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Console.dll",
+                      "sha256":  "B6A30433FC4AE294D83A4B0D13A5FD21D1D64DDACABD7D7C9CD26EC80B16D4B8",
+                      "size":  173904,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Console.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Core.dll",
+                      "sha256":  "6AF7BFD04F29ED0ACB14443F480E81F543EA6EC586E99AD4DDFF0BB2AA63E72A",
+                      "size":  23376,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Core.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Data.Common.dll",
+                      "sha256":  "A8EE9550DE066A72BE91D9B87ADB4155256C4B961D178AE2788DACE022811AD2",
+                      "size":  2860880,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Data.Common.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Data.DataSetExtensions.dll",
+                      "sha256":  "735C6543A16F6A700903A09D7BEA815B9143B9F679AF4A2A112F056835B1DFD9",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Data.DataSetExtensions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Data.dll",
+                      "sha256":  "F6FBE3819391FAEE13AA732AC1BB126FE81FF85B053C5EE3159A1EC9C9680E00",
+                      "size":  24912,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Data.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.Contracts.dll",
+                      "sha256":  "08AF8DA38DFB1DDB18E797E7FC71363D15A5922CEA752842B9E894C009ED3D75",
+                      "size":  16208,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.Contracts.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.Debug.dll",
+                      "sha256":  "F6B686611906A6EECAD54F9AF505F3EAE03C4A604A9154361E4AC8CDF13E9250",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.Debug.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.DiagnosticSource.dll",
+                      "sha256":  "8AA37A917A3748647FC984F777D56E5A393022474FD66D09D7BB98FD3EB69C5E",
+                      "size":  415568,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.DiagnosticSource.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.FileVersionInfo.dll",
+                      "sha256":  "C322C2DCAC6940C6E20676CDA0752B2F6E2E5194CB5043A957E5754A16870185",
+                      "size":  46928,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.FileVersionInfo.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.Process.dll",
+                      "sha256":  "B532A720F07DF58E3A4891D57D0309F3EB17D651DED8C61DD554880FFD450C65",
+                      "size":  337744,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.Process.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.StackTrace.dll",
+                      "sha256":  "6A030932791CEC65C932CD41EE1AFC3C31FC2D0CD49375ECBCEEA0E46F1F1F69",
+                      "size":  46928,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.StackTrace.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.TextWriterTraceListener.dll",
+                      "sha256":  "D32CED1B6EC54420A4CF91D4E7B009AB56737778472462E33371E4F870ED0433",
+                      "size":  67368,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.TextWriterTraceListener.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.Tools.dll",
+                      "sha256":  "B8F9EA78EACA682D30807E105E8CC26D63AC4EC725FC61267F3617E27372C1FA",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.Tools.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.TraceSource.dll",
+                      "sha256":  "AD5E60214E43E47930E282D52DBC21C137D780D6A9DE57CA881D1566682C247E",
+                      "size":  145232,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.TraceSource.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Diagnostics.Tracing.dll",
+                      "sha256":  "FDFE02CD9A9F0E9BF400F869B295C0C9F62DAC8D0B5A9FAE9F6F7214C27601D7",
+                      "size":  16208,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Diagnostics.Tracing.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.dll",
+                      "sha256":  "3B43F811ED2E3E3CA97516708E659A58D31A569B641E8C1C09F92800D81E5933",
+                      "size":  49960,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Drawing.dll",
+                      "sha256":  "EAECB3E17BC11A4FDC82C8558267E4282AD1AD952C31E0941EEABE040410B716",
+                      "size":  20264,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Drawing.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Drawing.Primitives.dll",
+                      "sha256":  "9FD5AE89278C8DB0FDD5804A210C69A1A59862AF61FDC3B78817F97D253BE5FB",
+                      "size":  132904,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Drawing.Primitives.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Dynamic.Runtime.dll",
+                      "sha256":  "2511E513F1F3260BE23EDEEB1FD4F0FFF36B8E94317A9AB3CAECACB27BC619DE",
+                      "size":  16168,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Dynamic.Runtime.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Formats.Asn1.dll",
+                      "sha256":  "07B316621AD4C603B8E11C4FC9F329C07D42B64DD8911760C1432C5B71C025D8",
+                      "size":  243496,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Formats.Asn1.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Formats.Tar.dll",
+                      "sha256":  "11D1F405631BA52BE402242DF1D9FE4D8768D28894E73A473FD689D926C94E0E",
+                      "size":  292688,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Formats.Tar.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Globalization.Calendars.dll",
+                      "sha256":  "29431CFD2DCBB00DFEB5741A9780BF1B4DBCB56408A6D3B4126CAA9191A2642A",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Globalization.Calendars.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Globalization.dll",
+                      "sha256":  "AF9E738B239AE0C50C96D9D880568EA476541F03E63273F345D33F18A3ADDD5F",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Globalization.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Globalization.Extensions.dll",
+                      "sha256":  "3FCEF2B02DFA1C9CBADC2605695CB39D0FABC80B699751E9FD83647C33078625",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Globalization.Extensions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.Compression.Brotli.dll",
+                      "sha256":  "826E4272C182B738096C625AC172C08E9883E5F403F8BC2C265C66C148B598B7",
+                      "size":  83752,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.Compression.Brotli.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.Compression.dll",
+                      "sha256":  "4735EA7324369C962B301FD43A6232ED28EBC2F726F9B0798CF62A3381D4AF51",
+                      "size":  264016,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.Compression.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.Compression.FileSystem.dll",
+                      "sha256":  "AE562081C19665C492648114187E99E2B208C0097FC1AC8A68B0CC2C7A303FF1",
+                      "size":  15184,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.Compression.FileSystem.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.Compression.Native.dll",
+                      "sha256":  "11F20A71F8E5D847B7FC26C75CD8F0CCE71BAC242837A762B30CBD95DEEC6D01",
+                      "size":  828200,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.Compression.Native.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.Compression.ZipFile.dll",
+                      "sha256":  "22EE80573022E797A3E77688F4B66D50FB66FC8455BFCB5FD6A53C813450EA1A",
+                      "size":  55080,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.Compression.ZipFile.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.dll",
+                      "sha256":  "C09E39A8B39C8F0D54907A8BB7F0A95CE380A912A80A42C90A61FE7479EAF185",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.FileSystem.AccessControl.dll",
+                      "sha256":  "E571FB2430B4BF60854B52A68A646A5F19605E05B7B97AAB0B53787A281325C9",
+                      "size":  104232,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.FileSystem.AccessControl.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.FileSystem.dll",
+                      "sha256":  "0388B935578E434C400CF29513CFE0445AE4E5CE6F16CEF4151405907931509E",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.FileSystem.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.FileSystem.DriveInfo.dll",
+                      "sha256":  "1BCE944CFAE3E124380AEF60163988C315B232E4309DD8F01206C12EF84F6EEE",
+                      "size":  55080,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.FileSystem.DriveInfo.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.FileSystem.Primitives.dll",
+                      "sha256":  "91C28D44B18D039F319D5433229FD9003B24FE07199CE861935A2651482E31DC",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.FileSystem.Primitives.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.FileSystem.Watcher.dll",
+                      "sha256":  "E65AEE46A84388611F97FE8DD6100BFB7BA3FE37119E255E9B3EF11171061C50",
+                      "size":  87848,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.FileSystem.Watcher.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.IsolatedStorage.dll",
+                      "sha256":  "C8BFF13359A2D0A14C644A8B60AEF0E940127CC3F810ACD813B521E2512F9A3A",
+                      "size":  91984,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.IsolatedStorage.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.MemoryMappedFiles.dll",
+                      "sha256":  "E29F98EB15B7CE8AA4AF5B2560EA30F57FC897233BED892062823D643AB2F57E",
+                      "size":  83752,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.MemoryMappedFiles.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.Pipes.AccessControl.dll",
+                      "sha256":  "3444D887B589FBDC709C64EE68CD30187A8021AE5FD90A2FA9CEFE7E8F2010D0",
+                      "size":  16168,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.Pipes.AccessControl.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.Pipes.dll",
+                      "sha256":  "A518EEF58923A0519635BDED25B776C39551112F9523470132719826AFC80CAC",
+                      "size":  165672,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.Pipes.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.IO.UnmanagedMemoryStream.dll",
+                      "sha256":  "B7E31EEF62E2E81E42F6FA592BBC0344ED5EC29FB8CD539E8121E0DFA8011785",
+                      "size":  15184,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.IO.UnmanagedMemoryStream.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Linq.dll",
+                      "sha256":  "7108E362744F21F5D1002CE59DDCFA2DEFFD1FA778A4F0471B30CB19F94DD2F4",
+                      "size":  542504,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Linq.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Linq.Expressions.dll",
+                      "sha256":  "2F66911D8BBAE820428FDA2A32B20EC8773E17C103694207F178580E2EC397FA",
+                      "size":  3675984,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Linq.Expressions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Linq.Parallel.dll",
+                      "sha256":  "C199CF92172C54123278A2F83B1FFDFAE74BAD52B349E78D105507D328860BAA",
+                      "size":  804648,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Linq.Parallel.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Linq.Queryable.dll",
+                      "sha256":  "44AB55D1304A7CB5BF42AC2C562E4C618FA6B2D0E34FB9BB0EADE336DA57CBD3",
+                      "size":  173864,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Linq.Queryable.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Memory.dll",
+                      "sha256":  "8C0C3E2561CDFABAB3510EC3A5AF174FB0EC6AADF2B02FE22685E39F8A28128F",
+                      "size":  157480,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Memory.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.dll",
+                      "sha256":  "92833A473E5409A73219B5DAA10FA215300FE29AC44FDFE747D91E30675604C0",
+                      "size":  17192,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Http.dll",
+                      "sha256":  "32B82169FA80294B867B81C978CC6C1232E3706F509633E8477AAEF9B6910F4C",
+                      "size":  1734440,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Http.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Http.Json.dll",
+                      "sha256":  "26D72F2089E533D78DC43E4D107F6CBA6FD1DCECC2C087134157D8DA6F44EE3F",
+                      "size":  128808,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Http.Json.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.HttpListener.dll",
+                      "sha256":  "7823EB41F1517D148ECE1A0E379ECD80804C57C106394D593AF41CD280A557E3",
+                      "size":  550736,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.HttpListener.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Mail.dll",
+                      "sha256":  "73AD866370CE4E2A7B7CE3A4317A1803B14A4EB0E465AFF340BA13CC9EA53E5F",
+                      "size":  431912,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Mail.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.NameResolution.dll",
+                      "sha256":  "91FDE67FE46E11BAE06A853A3F3DB9D6076D633FB614C19A9811825E3AF5D111",
+                      "size":  112464,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.NameResolution.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.NetworkInformation.dll",
+                      "sha256":  "63FCE974E689BEFE1022EDC446F281E529AA4F84CC531D60E21C7F68D43B05BA",
+                      "size":  157480,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.NetworkInformation.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Ping.dll",
+                      "sha256":  "28643F73194D803EFEB0760135346006112CE931C353AA18CD80573FFC9F6C21",
+                      "size":  96040,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Ping.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Primitives.dll",
+                      "sha256":  "4E464CF88666AE6E9AF33D663054EFA4885F8350E2C00A5AEC193F022B7042F9",
+                      "size":  231208,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Primitives.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Quic.dll",
+                      "sha256":  "48253DD7648E23C65DC888C709D3FF23452A59B04E3AE95E838C00A19993E82C",
+                      "size":  288552,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Quic.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Requests.dll",
+                      "sha256":  "143372B516F47E2017A6B53CABAE3BBF0100A43C0507BDB6D97E3F22A05F4393",
+                      "size":  345896,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Requests.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Security.dll",
+                      "sha256":  "7F373D8D95CE5FE80E8C2FA76169349DB4936AC56CF2067EA79A7A32987B097B",
+                      "size":  669480,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Security.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.ServicePoint.dll",
+                      "sha256":  "719E334097C934FABDFBC8B313C943E27B25533A4B80A9708E440F5EFBEB9DBC",
+                      "size":  46888,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.ServicePoint.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.Sockets.dll",
+                      "sha256":  "D536ED205297634940896F45FBB0E506270CEB7DE469FB076448103338B7D534",
+                      "size":  546600,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.Sockets.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.WebClient.dll",
+                      "sha256":  "1B85587AF566F0D003E510418183FE7AE72662D3A6758FE5CF2880879D2F147A",
+                      "size":  169768,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.WebClient.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.WebHeaderCollection.dll",
+                      "sha256":  "4D990F12E3BE647F9E2AC0C726D45907008AFF7259CD9FA01544AB9428D9E68D",
+                      "size":  67368,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.WebHeaderCollection.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.WebProxy.dll",
+                      "sha256":  "DA0492FB6400E45206720F58518783046497C19B067F41228AD5D8C7365583FC",
+                      "size":  42792,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.WebProxy.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.WebSockets.Client.dll",
+                      "sha256":  "260AA500E6333753723A99A1AAF99AE9F9C4513A2D30E35E735889C64596CA8D",
+                      "size":  100136,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.WebSockets.Client.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Net.WebSockets.dll",
+                      "sha256":  "0E1613A9D0FAC0A756FBE7069214BC01E5AF8C2C312DD77BB1FDED30011DD8DA",
+                      "size":  190248,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Net.WebSockets.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Numerics.dll",
+                      "sha256":  "0DC62E3CEE7AE47C063801CB2A0D058CB64CF7E6E17B494D351F65CF1856E25D",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Numerics.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Numerics.Vectors.dll",
+                      "sha256":  "F31765D06E52CD9136041BA73DE02B2873C957634972EE18B359729753CD8EB6",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Numerics.Vectors.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ObjectModel.dll",
+                      "sha256":  "6543DF5B88D72ADB9184908C5F3A2B084755956B247A4F559D3CD171A9BDA4BD",
+                      "size":  79656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ObjectModel.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Private.CoreLib.dll",
+                      "sha256":  "E7816C58140BFAE07F2A046779C7049048DAA94FCD042CD866849865E5CFF054",
+                      "size":  13174568,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Private.CoreLib.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Private.DataContractSerialization.dll",
+                      "sha256":  "5A4F804117D9809B475C90960EFFA732CDA08C7DCF237DD0DAC8A75E3B4368C1",
+                      "size":  2082600,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Private.DataContractSerialization.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Private.Uri.dll",
+                      "sha256":  "18C7AB19DCBC6BA4927F0CBB6A536A6DD1D958369E4400E61FAFC5C865C92C34",
+                      "size":  259880,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Private.Uri.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Private.Xml.dll",
+                      "sha256":  "212F6CD75D277DF2A7D4FF7D50F58745A7169CF38FC127A93ECB890276CBBCAE",
+                      "size":  7997224,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Private.Xml.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Private.Xml.Linq.dll",
+                      "sha256":  "DDE3E9E8FF5DC4B59225235CD214BF438CDE8534EC781AC95640AAF4110BAAB0",
+                      "size":  403240,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Private.Xml.Linq.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.DispatchProxy.dll",
+                      "sha256":  "1C29BEF9AE0B2A4F0BA79CB6AF0EA2961D446D3AEBDC42A0CE602EAAF2B43662",
+                      "size":  75600,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.DispatchProxy.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.dll",
+                      "sha256":  "ABBBD5F095403C3B51FE671F6315DAA8153C2D277DE497F654B7A9AC4FB46F3F",
+                      "size":  16168,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.Emit.dll",
+                      "sha256":  "6C86419C0026C3BC3D29DB984CBC53EA20A2D15AAFF7F430DA8BFA773D528FEF",
+                      "size":  128848,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.Emit.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.Emit.ILGeneration.dll",
+                      "sha256":  "BB615DDF45DE16583A2FE7205E814EC820AE2719D88F1DF71FCC059C0EEE6BA7",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.Emit.ILGeneration.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.Emit.Lightweight.dll",
+                      "sha256":  "1DCD4BD45FBF16CE575FB9B0272001F314A40641BD445ABB2857EBE439395AC9",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.Emit.Lightweight.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.Extensions.dll",
+                      "sha256":  "81DE7B9AC0CA4473C2C951CBE45DFE8502468CD9FF4488822D4AEFCF6D405E4B",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.Extensions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.Metadata.dll",
+                      "sha256":  "126835B3BAF64BFE149961E649BA1DBD747276B7F60597CD5C9F4C58CC12E644",
+                      "size":  1115944,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.Metadata.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.Primitives.dll",
+                      "sha256":  "53FE1251AF758FFE9FA66E658CC6C21FA371598E8D05CAE9E77904890846F8B7",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.Primitives.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Reflection.TypeExtensions.dll",
+                      "sha256":  "DFA95E81019D2E1726F98AF642A62296C141117E2D087B88ADB2482298E64D93",
+                      "size":  42792,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Reflection.TypeExtensions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Resources.Reader.dll",
+                      "sha256":  "0D145D99FF948FB5A30E6193F593DC55FCBC2BD3AEA7BD5E0A515EBBA0223410",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Resources.Reader.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Resources.ResourceManager.dll",
+                      "sha256":  "C0E4C2C1552D8DFE52A22787EEFA612EB4B84679CC2CD6CC3732F7AD98C4738B",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Resources.ResourceManager.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Resources.Writer.dll",
+                      "sha256":  "7803C153FE0DBF1FE068179F243BAC7B2DF9D2377E562B8491C8764BDC85274F",
+                      "size":  50984,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Resources.Writer.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.CompilerServices.Unsafe.dll",
+                      "sha256":  "EA1985572F996DA445C7B8D236886F890FF64CAAC0851D542C6E366B4CF475EA",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.CompilerServices.Unsafe.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.CompilerServices.VisualC.dll",
+                      "sha256":  "7A17580361F95E2828612A95E27CAAB20F23533DCC707E2115F10AE6CCC24319",
+                      "size":  30544,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.CompilerServices.VisualC.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.dll",
+                      "sha256":  "E044D7CAA0B903794245B593AE7EA793EE270374E2DAACB3035FA11031F7FB57",
+                      "size":  43344,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Extensions.dll",
+                      "sha256":  "67BC281769BA0A81E7D725EE0329D221F9827B2805988E62E91E72CF32C5549C",
+                      "size":  17704,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Extensions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Handles.dll",
+                      "sha256":  "B2260D6F30CD9BD12E9FB8C2D433D2B04749A670823A23A6549AB3482D19DBDB",
+                      "size":  15184,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Handles.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.InteropServices.dll",
+                      "sha256":  "DB2CFC2B5E96FEA5E79CBB84F0C4E4E670592DBD875E04D2A4D1E05024581231",
+                      "size":  96040,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.InteropServices.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.InteropServices.JavaScript.dll",
+                      "sha256":  "CBBB4C7105175FE7F80638378956C25D57E93BCD486CB9ACB63B37CB418DBE31",
+                      "size":  51024,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.InteropServices.JavaScript.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.InteropServices.RuntimeInformation.dll",
+                      "sha256":  "0A5B800566F00CF9E5F063B6240150E2441D4F52746DBA260068901326BF8302",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.InteropServices.RuntimeInformation.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Intrinsics.dll",
+                      "sha256":  "34461FFA71DF5123B883C6DFB9C3D8B9F56FA7178D565BF1FD2C808C900F83D4",
+                      "size":  16720,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Intrinsics.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Loader.dll",
+                      "sha256":  "5B5061346D1F7E1ADB208207DD5D1A812DB3984E1C9A0109DC875B1712811E9A",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Loader.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Numerics.dll",
+                      "sha256":  "2D115DBB4845D3C3B5BCBDD8ACF552A1C3E657910A28485040D9CF0D5EC83489",
+                      "size":  329512,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Numerics.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Serialization.dll",
+                      "sha256":  "C19537522408A91CC82195DFAC95960275FAB4CCB845C8F4F405B2B9709F8FB2",
+                      "size":  16680,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Serialization.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Serialization.Formatters.dll",
+                      "sha256":  "123CE2C5F0C2F63AC56D9E9105D749D14639F3EDD0BC8CCC567C3C637E2CADF6",
+                      "size":  309032,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Serialization.Formatters.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Serialization.Json.dll",
+                      "sha256":  "175A5783313651AC27809A6C39740B120D62C63E37181DD0E39AF3A3567EB074",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Serialization.Json.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Serialization.Primitives.dll",
+                      "sha256":  "684F0C2B09851D2FB2ED514AE4BD913CDC248CA3079529F2F7F9741FCC9572BB",
+                      "size":  38696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Serialization.Primitives.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Runtime.Serialization.Xml.dll",
+                      "sha256":  "D974EFC6C48EBDFAEF676A05878D8CDC69BE521EE7F25A5FBD8C934251414CB6",
+                      "size":  16680,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Runtime.Serialization.Xml.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.AccessControl.dll",
+                      "sha256":  "23046DBF9E26A154DD80BD4706070D76BF4045D55BBCC680951A731A4EF22195",
+                      "size":  231208,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.AccessControl.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Claims.dll",
+                      "sha256":  "80BB6CEF3DE39852ECDF7E51AA0D327E23DA9AAC171C0469193498334E70709A",
+                      "size":  100136,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Claims.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Cryptography.Algorithms.dll",
+                      "sha256":  "2606A842244B54E9F0570E690A64C56EB2B9BEEA1165EFB0A905E87893F89371",
+                      "size":  17192,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Cryptography.Algorithms.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Cryptography.Cng.dll",
+                      "sha256":  "0588B9DB131F749F0BA0F766714320A2B426616CFF70EB688B85FE1894B16B5C",
+                      "size":  16168,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Cryptography.Cng.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Cryptography.Csp.dll",
+                      "sha256":  "A2B17F45461E2ACD99CF18165CF19EB5880BD3A2DF7F416E2302941619BC6A50",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Cryptography.Csp.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Cryptography.dll",
+                      "sha256":  "DDDC9D393781AA1A5D729A4EB0EC5E6C48A37EB5DDA8C878B6C0E226345D6324",
+                      "size":  2049872,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Cryptography.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Cryptography.Encoding.dll",
+                      "sha256":  "42F08361253C11391602BB3A340D5A965CB9ACE48510112997AB4F30C60C7D47",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Cryptography.Encoding.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Cryptography.OpenSsl.dll",
+                      "sha256":  "21C46CE3805AC6A3244C0D013E77F6B8353EE38B694A4F357D079ED2CAB72CDC",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Cryptography.OpenSsl.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Cryptography.Primitives.dll",
+                      "sha256":  "174D7D2A4BEB1F1939ADA8C4736803ACE662A502FB862999F48F9F7C0FC1C409",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Cryptography.Primitives.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Cryptography.X509Certificates.dll",
+                      "sha256":  "4E830C798C51766A5AC2C5BEFDFEFE8BEC48D7417BFF8FCF359D3BAD0B5EDA18",
+                      "size":  16680,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Cryptography.X509Certificates.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.dll",
+                      "sha256":  "82A02DD492366F6F36D1620783749B5E0F471E85FE1C34A5C554741DAC48FCBB",
+                      "size":  18216,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Principal.dll",
+                      "sha256":  "46FE40F5F195B614A4E9F58F04FFC976837A4E4649EB1B514B1209F6E0FB8E6E",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Principal.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.Principal.Windows.dll",
+                      "sha256":  "D911278230756F0BD75756E99227D6C5D40DD766C2153F59431C3E77E75B8F47",
+                      "size":  186192,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.Principal.Windows.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Security.SecureString.dll",
+                      "sha256":  "EFB94A3B5F774EEFFABC2FB2B3B3B64262C390DFE2641CC2267156AB48DBA42D",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Security.SecureString.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ServiceModel.Web.dll",
+                      "sha256":  "E8E62B9EE550BBCC3271E98358177DD29AC30E9258242C5E11353D5C2F7A9401",
+                      "size":  16680,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ServiceModel.Web.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ServiceProcess.dll",
+                      "sha256":  "58A589A7E6316449A8F42905D0C60272E88EC5E588E664C31C605AE8EB6817DC",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ServiceProcess.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Text.Encoding.CodePages.dll",
+                      "sha256":  "0F279749AB0F71876709615437BD29D19B76D296CA89F1A4251F721949ED8F2E",
+                      "size":  861992,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Text.Encoding.CodePages.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Text.Encoding.dll",
+                      "sha256":  "C45C1B5945B0003440D918AB031401991850D0F7C3C479213259EB756E1906A5",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Text.Encoding.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Text.Encoding.Extensions.dll",
+                      "sha256":  "99271FB38BF8DEA56C91771B933A9E458C85CECA4E2CC64E8FB8C8463455B92F",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Text.Encoding.Extensions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Text.Encodings.Web.dll",
+                      "sha256":  "7AF35CC384947815D9882296C38B60FDD402C5AA7EF7F431F6FB32C45A2C3849",
+                      "size":  132944,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Text.Encodings.Web.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Text.Json.dll",
+                      "sha256":  "5752903625E9CC781568588B0F40ED6D45CBFBF2513FD16580F76A32D06B927D",
+                      "size":  1500968,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Text.Json.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Text.RegularExpressions.dll",
+                      "sha256":  "B56C9187C58D890D2B76975D9AF6A245969F5AA4FC5AFAA17A76783A106F2241",
+                      "size":  1021736,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Text.RegularExpressions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.Channels.dll",
+                      "sha256":  "DDB956DFE00106230CDC47AFF1D13C034A8A4CC59A2E881AC16DE458E797AF61",
+                      "size":  132904,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.Channels.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.dll",
+                      "sha256":  "9DBA530A9B5C3883F7A21CFC2FDA1F17A11DCAFCD1792159322861AE7CA914EA",
+                      "size":  83752,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.Overlapped.dll",
+                      "sha256":  "39B9EF70CB9DCAD01C0B0E1A0F7B606E4C37088CB86B46EA68BE7F596BB4B912",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.Overlapped.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.Tasks.Dataflow.dll",
+                      "sha256":  "2FA7AF13081B940051BF9EC8A5EB9141CEC42740A694136937A519BBEEAB04D9",
+                      "size":  489256,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.Tasks.Dataflow.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.Tasks.dll",
+                      "sha256":  "761FC15D6982272BF690B25D63B473021BBE6F00E55556077E1BACAEE9340591",
+                      "size":  16680,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.Tasks.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.Tasks.Extensions.dll",
+                      "sha256":  "7D03DD463F9446B199AF9E33131004E35959E0985B0BB0DF481E6B955064BC07",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.Tasks.Extensions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.Tasks.Parallel.dll",
+                      "sha256":  "E1C7565FA52A2FD4A1D2A1AC2F0FB1A6B824D247A715EEFB9977B5DD24AF01D3",
+                      "size":  132904,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.Tasks.Parallel.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.Thread.dll",
+                      "sha256":  "6EBA1E430E4EA204555B53C8CB0B3DE62596B342EFE780FCA49F231D8C827D47",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.Thread.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.ThreadPool.dll",
+                      "sha256":  "4FC486ED4F5F498A0FAA1E67ACE016674109B10B41B254FF9021107AC610C036",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.ThreadPool.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Threading.Timer.dll",
+                      "sha256":  "08A43AC40A8E4C0110688209D9FE03B1D4FEA94B8ACE6AD5797B32176DA8F2F3",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Threading.Timer.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Transactions.dll",
+                      "sha256":  "96884AA9D725C3FF25CE34B347E08A2642CC6082DA31E892C6DF1BAD909E8E56",
+                      "size":  16208,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Transactions.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Transactions.Local.dll",
+                      "sha256":  "42A5F309F01E38398C4F2B55A40BB50350F7428916C5840E96085EF6E2E4AA0F",
+                      "size":  661288,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Transactions.Local.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.ValueTuple.dll",
+                      "sha256":  "A144A0E9780C808B6BF82B4FA9185DE2EEDBBF638E6CC6CF8DD19049BFC9B26A",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.ValueTuple.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Web.dll",
+                      "sha256":  "760D8D57A9FC4F8701FAD2524355BB702E96ECEA45BAC45FCD6A29837F050659",
+                      "size":  15144,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Web.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Web.HttpUtility.dll",
+                      "sha256":  "57904E0D4EA5F38E110CFF78D8324DD2B83E894F3F34F1990C93ED831E7FAB11",
+                      "size":  59176,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Web.HttpUtility.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Windows.dll",
+                      "sha256":  "354A1E77A180C0785B74E4C37270E9480AA18B9CBF6A5744E0F99549E6373013",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Windows.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.dll",
+                      "sha256":  "D720384C0EEA1185F6B8ED595CDD3ABE9B9E1ED485855DF58CC896F830617A4C",
+                      "size":  23376,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.Linq.dll",
+                      "sha256":  "26C46868A5858796ECE01D569AA7A8D225511127480CEDFD42E463B50116EF2A",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.Linq.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.ReaderWriter.dll",
+                      "sha256":  "B0440916BB4A21D67F787C82277AC514E9886AEE28E2C6536FF12BE344CF5981",
+                      "size":  21840,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.ReaderWriter.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.Serialization.dll",
+                      "sha256":  "D2EA99F530D94390D7BE1A978EF3C73ADF4CE6A2E8CDE8E4BA211A32FE7D4435",
+                      "size":  16168,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.Serialization.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.XDocument.dll",
+                      "sha256":  "B97E7405AF292578B97613BAC7BF982B14B3839FA01226792D72FC33EF01FA00",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.XDocument.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.XmlDocument.dll",
+                      "sha256":  "3CA525E8114113BC6C808AB8E68DAE4E3C966E81DCD930E9CCD55AE2570F1D1A",
+                      "size":  15696,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.XmlDocument.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.XmlSerializer.dll",
+                      "sha256":  "54D21F57128BFADAC70E52B07C26CCB000B3BD66B5F7B22C06EF02762E7744F1",
+                      "size":  17704,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.XmlSerializer.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.XPath.dll",
+                      "sha256":  "56418254F5844FC62A5084CD9C65F98D5F620ED52B37DCC5085B2EF9F1050986",
+                      "size":  15656,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.XPath.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/System.Xml.XPath.XDocument.dll",
+                      "sha256":  "11DF2474B7E8AC0D57A31BB646525DD90730F88F3A84358FE176D288ECB42217",
+                      "size":  30504,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/System.Xml.XPath.XDocument.dll"
+                  },
+                  {
+                      "path":  "data_ProjectEra_windows_x86_64/WindowsBase.dll",
+                      "sha256":  "AB364BAE5092DE933B0A6CF61B37E904758B0CAA70E8492327FA8215D670CE60",
+                      "size":  16168,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/data_ProjectEra_windows_x86_64/WindowsBase.dll"
+                  },
+                  {
+                      "path":  "EraUpdater.deps.json",
+                      "sha256":  "64B0C0066D0B581045F5C5495DA388A41837C278682313AB11F370A12DA6E9B2",
+                      "size":  422,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/EraUpdater.deps.json"
+                  },
+                  {
+                      "path":  "EraUpdater.dll",
+                      "sha256":  "443461AED9F7BAE27168F6CAC06EDBB7835521E0E8E287C5B2404F3CBFCAA480",
+                      "size":  15360,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/EraUpdater.dll"
+                  },
+                  {
+                      "path":  "EraUpdater.exe",
+                      "sha256":  "9C45B2ED536F778FD3845B13537C6492043662704C5196941554C806EE59EC8F",
+                      "size":  151552,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/EraUpdater.exe"
+                  },
+                  {
+                      "path":  "EraUpdater.runtimeconfig.json",
+                      "sha256":  "28329CF08F6505E73806B17558B187C02F0C1C516FE47EBFB7A013D082AAA306",
+                      "size":  340,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/EraUpdater.runtimeconfig.json"
+                  },
+                  {
+                      "path":  "FierceDeity.exe",
+                      "sha256":  "8379FCF0BC7E97BC869887D7EC925EC9521D10EB0FA0DE139EB871FE8851BE96",
+                      "size":  109614080,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/FierceDeity.exe"
+                  },
+                  {
+                      "path":  "FierceDeity.pck",
+                      "sha256":  "A2788187F775E20B6E05E42AB492CE41CF752D8F4E958344DAC3703E1F07DFC1",
+                      "size":  4072479305,
+                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/FierceDeity.pck"
+                  }
+              ]
+}
