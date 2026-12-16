@@ -1190,18 +1190,6 @@
                       "sha256":  "28329CF08F6505E73806B17558B187C02F0C1C516FE47EBFB7A013D082AAA306",
                       "size":  340,
                       "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/EraUpdater.runtimeconfig.json"
-                  },
-                  {
-                      "path":  "FierceDeity.exe",
-                      "sha256":  "8379FCF0BC7E97BC869887D7EC925EC9521D10EB0FA0DE139EB871FE8851BE96",
-                      "size":  109614080,
-                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/FierceDeity.exe"
-                  },
-                  {
-                      "path":  "FierceDeity.pck",
-                      "sha256":  "A2788187F775E20B6E05E42AB492CE41CF752D8F4E958344DAC3703E1F07DFC1",
-                      "size":  4072479305,
-                      "url":  "https://raw.githubusercontent.com/FcoDLeon/fierce-deity-updates/main/FierceDeity.pck"
                   }
               ]
 }
